@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:2563EB&height=200&section=header&text=ROHIT%20TANGER&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20Java%20%7C%20AI%20%26%20Data%20Science&descAlignY=60&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=200&section=header&text=ROHIT%20TANGER&fontSize=48&fontColor=FFFFFF" width="100%" />
 
 ### Building • Learning • Solving • Contributing
 
