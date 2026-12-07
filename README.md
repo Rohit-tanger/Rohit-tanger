@@ -15,7 +15,32 @@
 </div>
 
 ---
+ <p align="right">
+  <img src="https://count.getloli.com/@Rohit-tanger?theme=booru-huggboo&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" />
+</p>
 
+
+## `$ tech-stack`
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,js,cpp" />
+</p>
+
+**Development & Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,mysql,firebase" />
+</p>
+
+**Currently Exploring**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,nextjs,react,tailwind,typescript" />
+</p>
+
+---
 ## `$ whoami`
 
 ```java
@@ -47,27 +72,6 @@ public class RohitTanger {
 
 ---
 
-## `$ tech-stack`
-
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,js,cpp" />
-</p>
-
-**Development & Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,mysql,firebase" />
-</p>
-
-**Currently Exploring**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,nextjs,react,tailwind,typescript" />
-</p>
-
----
 
 ## `$ featured-projects`
 
