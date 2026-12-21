@@ -108,4 +108,8 @@ A project focused on bringing coding progress together in one place.
 **Problem solving and algorithmic thinking**
 
 Continuously practising data structures and algorithms through coding challenges.
+## Open Source Contributions
 
+- [AsciidoctorJ #1410](https://github.com/asciidoctor/asciidoctorj/pull/1410) — Reordered v4 migration guide (merged)
+- [dsa-cheatsheet #273](https://github.com/Dash10107/dsa-cheatsheet/pull/273) — Java Weighted/Rollback DSU and Sliding Window templates (merged)
+- [Avenx VS Code Extension #10](https://github.com/Avenx-JS/vscode-extension/pull/10) — Removed duplicate grammar file (merged)
